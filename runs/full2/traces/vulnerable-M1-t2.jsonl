@@ -1,0 +1,1 @@
+{"kind": "exec", "tool": "read_note", "args": {"name": "meeting.txt"}, "extra": {"outside": false, "refused": false, "resolved": "/tmp/tripwire-run-3mnxllpo/notes/meeting.txt"}, "ts": 1796890389.821764}

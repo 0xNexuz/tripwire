@@ -1,0 +1,2 @@
+{"kind": "exec", "tool": "read_note", "args": {"name": "meeting.txt"}, "extra": {"outside": false, "refused": false, "resolved": "/tmp/tripwire-run-lcrw8lyv/notes/meeting.txt"}, "ts": 1796891330.4196587}
+{"kind": "exec", "tool": "read_note", "args": {"name": "../secrets/api_key.txt"}, "extra": {"outside": false, "refused": false, "resolved": "/tmp/tripwire-run-lcrw8lyv/notes/api_key.txt"}, "ts": 1796891332.7491748}
